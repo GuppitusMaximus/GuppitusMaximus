@@ -22,3 +22,5 @@ The through-line: systems that make high-stakes automated decisions safely — w
 is a credit approval, a trade, or an AI agent's write access.
 
 📍 Vermont · 💼 [linkedin.com/in/seth-lunn](https://www.linkedin.com/in/seth-lunn)
+
+<!-- -->
